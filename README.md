@@ -1,4 +1,13 @@
 ## Hi there 👋
+I'm THAISREE , and I'm currently pursuing a Bachelor's degree in Computer Science and Engineering.passionate about exploring emerging technologies, turning ideas into practical solutions.
+
+🚀 My Interests: AI, Machine Learning, Data Science, and Generative AI.
+
+- 🔭 Currently working with LLMs, RAG, and AI Agents to build interesting pipelines and intelligent automations.
+- 🌱 Exploring Multi-Agent Systems, MCP (Model Context Protocol), and Generative AI concepts.
+- 🧠 Researching AI limitations, potential risks, and the challenges of building reliable and responsible AI systems.
+  
+- 📫 How to reach me: thaisree2006@gmail.com
 
 <!--
 **sree100-cyber/sree100-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
