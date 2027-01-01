@@ -1,5 +1,6 @@
 ## Hi 👋 I'm THAISREE
  I'm currently pursuing a Bachelor's degree in Computer Science and Engineering.passionate about exploring emerging technologies, turning ideas into practical solutions.
+ 
 <img data-importer="image" align="right" height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGdsdm0zcndpbGtkYTJ5YWh5eHBkZnEwM3FzcGFjdnE0cnM5MGltcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dUlhTFxtCbspPZVTKS/giphy.gif"  />
 
 🚀 My Interests: AI, Machine Learning, Data Science, and Generative AI.
